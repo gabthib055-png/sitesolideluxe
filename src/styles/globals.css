@@ -1,0 +1,156 @@
+:root {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  background: #0b0b0e;
+  color: #f2ede4;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header,
+.app-footer {
+  padding: 24px 8vw;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.app-footer-inner {
+  font-size: 0.875rem;
+  color: rgba(242, 237, 228, 0.7);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-logo {
+  font-family: "Libre Baskerville", "Times New Roman", serif;
+  letter-spacing: 0.08em;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  font-size: 0.875rem;
+}
+
+.nav-link-primary {
+  border-bottom: 1px solid currentColor;
+}
+
+.section {
+  padding: 96px 8vw;
+}
+
+.section-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.75rem;
+}
+
+.section-title {
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin: 0;
+}
+
+.section-content {
+  display: grid;
+  gap: 16px;
+}
+
+.section-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.section-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.btn {
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.btn-primary {
+  background: #c7a86a;
+  color: #0b0b0e;
+  border-color: transparent;
+}
+
+.btn-ghost {
+  background: transparent;
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: rgba(242, 237, 228, 0.4);
+}
+
+.text-muted {
+  color: rgba(242, 237, 228, 0.7);
+}
+
+.section-left .section-inner {
+  text-align: left;
+}
+
+.section-center .section-inner {
+  text-align: center;
+}
+
+.section-right .section-inner {
+  text-align: right;
+}
